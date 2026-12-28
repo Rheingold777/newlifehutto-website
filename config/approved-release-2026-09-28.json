@@ -1,5 +1,5 @@
 {
-  "archiveSha256": "2838a64e6c9ebc992f4b44c66e36fd4693f510b316c7804b9c65ecf3f5a142f3",
+  "archiveSha256": "fafdb21395a07faa78f030264e92734a0254b1ed1128593ee5a48f5cd54e25b7",
   "files": [
     {
       "bytes": 803,
@@ -22,9 +22,9 @@
       "sha256": "06787910054c59c0c786dab16fd12ac1ac26f5de7148feff2445576c5ba8c3ff"
     },
     {
-      "bytes": 16976,
+      "bytes": 16999,
       "path": "_nlh-pages/contact.page",
-      "sha256": "885671f9553d80b97da53e2dd3a888ce37074dd9c98d13addbffa8e3953388f0"
+      "sha256": "3205826d13c6b0d6bb593f32068276a90db75080c806b6c67b7e22f6279f9461"
     },
     {
       "bytes": 13932,
@@ -67,9 +67,9 @@
       "sha256": "54dc5f91603b080ba23fa343762728255d1f564fd5d0afe0cd3f735f2b0d314d"
     },
     {
-      "bytes": 15467,
+      "bytes": 15547,
       "path": "_nlh-pages/round-rock.page",
-      "sha256": "060ce79576d641b1e83b2af43a8546ec87b55e61b91abae075df6a2bdecd91c6"
+      "sha256": "0f6d14ea70094136dd4822082a136bc5420f9c780f13ae2585048f8d3bf6d28b"
     },
     {
       "bytes": 14122,
@@ -92,9 +92,9 @@
       "sha256": "3ff8fbe2d69e3bdb9d35847da56a4f03fd812c16c5f53a748d4cf9b859ad70ac"
     },
     {
-      "bytes": 14870,
+      "bytes": 15267,
       "path": "_nlh-pages/visit.page",
-      "sha256": "e7908e0cd9fc9d41b63667c2a4eeaa66228e9ebfb8d2ed8596cd14d5abc27a94"
+      "sha256": "726af303888c89b59a8e5df274973b9bf614b435d499d3709b241d0740931f00"
     },
     {
       "bytes": 13993,
@@ -214,8 +214,8 @@
     {
       "bytes": 1679,
       "path": "sitemap.xml",
-      "sha256": "d9b8c6e4eaf35b65d38b538ecc0fdc5bdfdfcc0edd5e4ade1b7642a16ee85d72"
+      "sha256": "7c262fbd86a80d84a5276e3dcb874af3f021a88fda149457d9abb89180c8773a"
     }
   ],
-  "release": "Approved baseline = live production Cloudflare Pages deploy 1f988a40 (2026-10-20): A2P 10DLC release (2026-09-28) + footer legal (#10) + GA4 hostname gate (12ed5fe3) + 10/19 design (1fd5ca9f) + IndexNow key file. Rebuilt 2026-10-20, CHIEF-approved."
+  "release": "File list = live production Cloudflare Pages deploy 8aa25dee (2026-12-28): previous list 1f988a40, plus the Dec 4 titles for /visit/ and /round-rock/ (b0909a90), plus links to the town and prayer pages. Rebuilt 2026-12-28. Rollback target: b0909a90."
 }
